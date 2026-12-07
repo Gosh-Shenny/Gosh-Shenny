@@ -1,3 +1,6 @@
+import {  } from "";
+      
+      
       //data for the table;
      // [
        // ["002", "assignment", "34", "23","77","66" ],
@@ -120,7 +123,7 @@
             //  if (element === "%") {
             //      for (let index = 0; index < input.value.length; index++) {
             //      var location = index;
-            //      var result = parseFloat(input.value[0] + "" + input.value[index])
+            //      var result = parse                                                                                                                                                                                                                                                                                                                                                                                              loat(input.value[0] + "" + input.value[index])
             //      var divisor = parseFloat(input.value[index + 1] + "" + input.value[input.value.length - 1])
             
             //      var answer = parseFloat(result) / 100;
@@ -189,14 +192,24 @@
       }
   }
 
-  var calulator = new Calulator()
-  calulator.placer();
+  //var calulator = new Calulator()
+  //calulator.placer();
+
+  function random(min,max){
+    return Math.floor(Math.random() * (max - min +1))+min
+  }
+
+while (true) {
+  let value = random(1,100)
+  var answer= prompt("Guess a number from 1 to 100")
 
 
 
-  
-  //class parent{
-  //  constructor(name){
-  //   var name = Goshen
-  //  }
-  //}
+
+}
+
+
+
+
+
+ 

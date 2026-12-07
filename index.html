@@ -1,26 +1,29 @@
 <!DOCTYPE html>
 <html>
   <head>
-    <title>shenny page</title>
+    <title>Portfolio</title>
     <link rel="stylesheet" href="./css/profile.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Montserrat:wgnt@300;400;500&display=swap">
   </head>
 
   <body>
+
     <header class="navbar">
-      
-      <div class="logo">Shenny <span>&lt;/&gt;</span> </div>
       <nav>
-        <ul>
-         <li>Home</li>
-         <li>About</li>
-         <li>Skils</li>
-         <li>Experience</li>
-         <li>Contact</li>
+       <div class="logo">Shenny</div>
+        <ul class="nav-links">
+         <li>HOME</li>
+         <li>ABOUT</li>
+         <li>SKILLS</li>
+         <li>PROJECTS</li>
+         <li>EXPERIENCE</li>
+         <li>CONTACT</li>
         </ul>
+        <button id="pink"> DOWNLOAD CV</button>
       </nav>
-      <button id="pink"> Download cv</button>
     </header>
+
+
 
     <div class="hello">
       <div>
@@ -29,8 +32,7 @@
        <h3>Software Engineer</h3>
        <p>I build responsive, user-friendly and efficient <br>
        web applications. I love turning ideas into <br> real life solutions through code.</p>
-      </div>
-
+       
       <div class="outline">
         <button class="view"> View My Projects </button>
         <button class="get">Get In Touch</button>
@@ -42,6 +44,10 @@
         <img src="../resources/x_icon-2.jpg" alt="" srcset="">
         <img src="../resources/email_icon-1.jpg" alt="">
       </div>
+      </div>
+      <div class="hello_img"><img src="./resources/woman.png" alt=""></div>
+      
+      
     </div>
 
     <div class="personality">
@@ -68,33 +74,53 @@
       <small>MY SKILLS</small>
       <h2>Technologies I Work With</h2>
       <div class="skills">
-        <button class="technologies"><img src="./resources/html.png" alt="" srcset=""> HTML</button>
-        <button class="technologies"><img src="./resources/css.png" alt="" srcset=""> CSS</button>
-        <button class="technologies"><img src="./resources/javascript.png" alt="" srcset=""> JAVASCRIPT</button>
-        <button class="technologies"><img src="./resources/react.png" alt="" srcset=""> REACT</button>
-        <button class="technologies"><img src="./resources/express.png" alt="" srcset=""> EXPRESS.JS</button>
-        <button class="technologies"><img src="./resources/mango DB.png" alt="" srcset=""> MANGO.DB</button>
-        <button class="technologies"><img src="./resources/git_icon.png" alt="" srcset=""> GIT</button>
-        <button class="technologies"><img src="./resources/github_icon-4.jpg" alt="" srcset=""> GITHUB</button>
-        <button class="technologies"><img src="./resources/tailwind.png" alt="" srcset=""> TAILWIND</button>
-        <button class="technologies"><img src="./resources/figma.png" alt="" srcset=""> FIGMA</button>
-        <button class="technologies"><img src="./resources/vs code.png" alt="" srcset="">VS CODE</button>
-        <button class="technologies"><img src="./resources/postman.png" alt="" srcset=""> POSTMAN</button>
-        <button class="technologies"><img src="./resources/node.png" alt="" srcset=""> NODE.JS</button>
+        <button class="technologies"><img src="./resources/html.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/css.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/javascript.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/react.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/express.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/mango DB.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/git_icon.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/github_icon-4.jpg" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/tailwind.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/figma.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/vs code.png" alt="" srcset=""></button>
+        <button class="technologies"><img src="./resources/postman.png" alt="" srcset=""> </button>
+        <button class="technologies"><img src="./resources/node.png" alt="" srcset=""> </button>
 
       </div>
 
     </div>
 
-    <div class="task">
-      <small>FEATURED PROJECTS</small>
-      <h4>Some Things I've Built</h4> <p>View All Projects</p>
-    </div>
-    <div class="projects">
-      <div class="card"><img src="../resources/taskflow-1.png" alt="" srcset=""> <h3><p>A productivity web app to help users manage tasks,set goals and track progress. </p></h3>
-      <div class="tags"> <span>React</span><span>Express.js</span><span>MongoDB</span></div></div>
+    
 
-    </div>
+    <section class="projects">
+      <div class="task">
+        <small>FEATURED PROJECTS</small>
+        <h4>Some Things I've Built</h4> 
+     </div>
+      <div class="grid">
+       <div class="taskflow">
+        <img src= "./resources/taskflow.png">
+          <div class="task">
+            <h3>TaskFlow</h3>
+           <p>A productivity web app to help users <br>
+            manage tasks ,set goals and track progress</p>
+            <div class="card">
+              <span>React</span>
+              <span>Mongo.DB</span>
+              <span>Node.js</span>
+              
+
+
+
+            </div>
+            
+          </div>
+       </div>
+      </div>
+
+    </section>
 
 
     <div class="bottom">
@@ -113,7 +139,7 @@
         <p><i class="fa-solid fa envelope"></i> onyinyechigoshen@gmail.com <br>+234 808 994 3678 <br>Lagos,Nigeria</p>
        
       </div>
-      <footer>Goshen Onyinyechi &lt;/&gt; Software Engineer| 2026 All rights reserved</footer>
+     
 
     </div>
     

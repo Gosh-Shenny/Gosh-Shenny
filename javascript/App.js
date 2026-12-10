@@ -73,52 +73,52 @@ import {  } from "";
     // ];
 
 
-
-    class Calulator {
-      
-      placer() {
-        
-        document.addEventListener('click', (event) => {
-          const input = document.getElementById("input");;
-          const zero = document.getElementById("zero");
-          const one = document.getElementById("one");
-          const two = document.getElementById("two");
-          const three = document.getElementById("three");
-          const four = document.getElementById("four");
-          const five = document.getElementById("five");
-          const six= document.getElementById("six");
-          const seven = document.getElementById("seven");
-          const eight = document.getElementById("eight");
-          const nine = document.getElementById("nine");
-          const clr= document.getElementById("clr");
-          const plus = document.getElementById("plus");
-          const minus = document.getElementById("minus");
-          const percent= document.getElementById("percent");
-          const dot = document.getElementById("dot");
-          const multiply = document.getElementById("multiply");
-          const equal= document.getElementById("equal");
-          const divide= document.getElementById("divide");
-          const del = document.getElementById("delete");
-          var target = event.target.closest('[id]');
-          if (!target) {
-            return
-          }
-
-          switch (target.id) {
-            case 'zero':
-              console.log("one has been pressed")
-              input.value += zero.textContent;
-              break;
-            case 'one':
-              console.log("one has been pressed")
-              input.value += one.textContent;
-             break;
-            case 'equal':
-              var ansswer = eval(input.value);
-              input.value = "";
-              input.value = ansswer;
-
-            //  const element = input.value[index];
+ //
+ //    class Calulator {
+ //      
+ //      placer() {
+ //        
+ //        document.addEventListener('click', (event) => {
+ //          const input = document.getElementById("input");;
+ //          const zero = document.getElementById("zero");
+ //          const one = document.getElementById("one");
+ //          const two = document.getElementById("two");
+ //          const three = document.getElementById("three");
+ //          const four = document.getElementById("four");
+ //          const five = document.getElementById("five");
+ //          const six= document.getElementById("six");
+ //          const seven = document.getElementById("seven");
+ //          const eight = document.getElementById("eight");
+ //          const nine = document.getElementById("nine");
+ //          const clr= document.getElementById("clr");
+ //          const plus = document.getElementById("plus");
+ //          const minus = document.getElementById("minus");
+ //          const percent= document.getElementById("percent");
+ //          const dot = document.getElementById("dot");
+ //          const multiply = document.getElementById("multiply");
+ //          const equal= document.getElementById("equal");
+ //          const divide= document.getElementById("divide");
+ //          const del = document.getElementById("delete");
+ //          var target = event.target.closest('[id]');
+ //          if (!target) {
+ //            return
+ //          }
+ //
+ //          switch (target.id) {
+ //            case 'zero':
+ //              console.log("one has been pressed")
+ //              input.value += zero.textContent;
+ //              break;
+ //            case 'one':
+ //              console.log("one has been pressed")
+ //              input.value += one.textContent;
+ //             break;
+ //            case 'equal':
+ //              var ansswer = eval(input.value);
+ //              input.value = "";
+ //              input.value = ansswer;
+ //
+ //            //  const element = input.value[index];
             //  console.log("element: " + element)
             //  if (element === "%") {
             //      for (let index = 0; index < input.value.length; index++) {
@@ -133,64 +133,64 @@ import {  } from "";
             //      }
                   
                   
-              break;
-           case 'two':
-              console.log("two has been pressed")
-              input.value += two.textContent;
-              break;
-            case 'three':
-              console.log("three has been pressed")
-              input.value += three.textContent;
-              break;
-            case 'four':
-              console.log("four has been pressed")
-              input.value += four.textContent;
-              break;
-            case 'five':
-              console.log("five has been pressed")
-              input.value += five.textContent;
-              break;
-            case 'percent':
-              input.value += percent.textContent;
-              break;
-            case 'six':
-              input.value += six.textContent;
-              break;
-            case 'seven':
-              input.value += seven.textContent;
-              break;
-            case 'eight':
-              input.value += eight.textContent;
-              break;
-            case 'nine':
-              input.value += nine.textContent;
-              break;
-            case 'zero':
-              input.value += zero.textContent;
-              break;
-            case 'plus':
-              input.value += plus.textContent;
-              break;
-            case 'minus':
-              input.value += minus.textContent;
-              break;
-            case 'multiply':
-              input.value += multiply.textContent;
-              break;
-            case 'divide':
-              input.value += divide.textContent;
-              break;
-            case 'dot':
-              input.value += dot.textContent;
-              break;
-              
-            default:
-              break;
-          }
-        })
-
-      }
-  }
+         //     break;
+         //  case 'two':
+         //     console.log("two has been pressed")
+         //     input.value += two.textContent;
+         //     break;
+         //   case 'three':
+         //     console.log("three has been pressed")
+         //     input.value += three.textContent;
+         //     break;
+         //   case 'four':
+         //     console.log("four has been pressed")
+         //     input.value += four.textContent;
+         //     break;
+         //   case 'five':
+         //     console.log("five has been pressed")
+         //     input.value += five.textContent;
+         //     break;
+         //   case 'percent':
+         //     input.value += percent.textContent;
+         //     break;
+         //   case 'six':
+         //     input.value += six.textContent;
+         //     break;
+         //   case 'seven':
+         //     input.value += seven.textContent;
+         //     break;
+         //   case 'eight':
+         //     input.value += eight.textContent;
+         //     break;
+         //   case 'nine':
+         //     input.value += nine.textContent;
+         //     break;
+         //   case 'zero':
+         //     input.value += zero.textContent;
+         //     break;
+         //   case 'plus':
+         //     input.value += plus.textContent;
+         //     break;
+         //   case 'minus':
+         //     input.value += minus.textContent;
+         //     break;
+         //   case 'multiply':
+         //     input.value += multiply.textContent;
+         //     break;
+         //   case 'divide':
+         //     input.value += divide.textContent;
+         //     break;
+         //   case 'dot':
+         //     input.value += dot.textContent;
+         //     break;
+ //        //     
+ //        //   default:
+ //        //     break;
+ //        // }
+ //       })
+//
+ //     }
+ // }
 
   //var calulator = new Calulator()
   //calulator.placer();
@@ -201,11 +201,13 @@ import {  } from "";
 
 while (true) {
   let value = random(1,100)
-  var answer= prompt("Guess a number from 1 to 100")
-
-
-
-
+  var answer= Number(prompt("Guess a number from 1 to 100"))
+  if (answer==value){
+   console.log("you guessed correct");
+   break
+  }else {
+    console.log("you guessed wrong")
+  }
 }
 
 
